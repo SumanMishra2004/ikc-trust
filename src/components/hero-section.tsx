@@ -66,7 +66,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 z-0">
         {/* Desktop */}
         <Image
-          src="/homebg.png"
+          src="/asd.png"
           alt={hero.imageAlt}
           fill
           priority

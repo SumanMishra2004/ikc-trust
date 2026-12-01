@@ -68,7 +68,7 @@ export const hero = {
     { icon: "legal",      label: "LEGAL RECOGNITION",    value: "Section 12A & 80G"             },
     { icon: "grassroots", label: "GRASSROOTS NETWORK",   value: "Direct Community Engagement"   },
   ],
-  imageUrl:       "/homebg.png",
+  imageUrl:       "/asd.png",
   mobileImageUrl: "/mobilebg.png",
   imageAlt: "IKC Trust community outreach — volunteers helping rural families in West Bengal",
 };
