@@ -1,4 +1,4 @@
-import { fetchAllConferenceEvents } from "@/sanity/queries/conference";
+import { fetchInitialConferenceEvents } from "@/sanity/queries/conference";
 import ConferenceHero from "@/components/conference/ConferenceHero";
 import ConferenceTimeline from "@/components/conference/ConferenceTimeline";
 
@@ -11,11 +11,15 @@ export const metadata = {
 };
 
 export default async function ConferencePage() {
-  const { events } = await fetchAllConferenceEvents();
+  const { events, hasMore, cursor } = await fetchInitialConferenceEvents();
   return (
     <main className="min-h-screen bg-ivory">
       <ConferenceHero />
-      <ConferenceTimeline events={events} />
+      <ConferenceTimeline
+        initialEvents={events}
+        initialHasMore={hasMore}
+        initialCursor={cursor}
+      />
     </main>
   );
 }

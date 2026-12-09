@@ -39,8 +39,15 @@ export interface ConferenceEvent {
   link?: string;
 }
 
+export interface PaginationCursor {
+  lastDate: string;
+  lastId: string;
+}
+
 export interface ConferenceEventsResult {
   events: ConferenceEvent[];
+  hasMore: boolean;
+  cursor: PaginationCursor | null;
 }
 
 // Re-export to avoid unused import warnings

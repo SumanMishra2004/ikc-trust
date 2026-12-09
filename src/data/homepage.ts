@@ -11,7 +11,7 @@ export const siteConfig = {
   tagline: "Integrated Knowledge & Care · Kolkata",
   headquarters: "5 Elgin Road, Heritage Enclave, Kolkata, West Bengal 700020, India",
   email: "admin@ikc.org.in",
-  phone: "+91 33 2456 7890",
+  phone: "+91 6294139898",
 };
 
 // ── Header navigation ─────────────────────────────────────────────────────────
@@ -88,17 +88,16 @@ export const about = {
     attribution: "— Charter of The Board of Trustees, Kolkata",
   },
   credentials: [
-    { value: "100%",      label: "Non-Profit Mandate",   description: "Zero administrative dilution of designated grassroots relief funds." },
-    { value: "FCRA & 80G",label: "Statutory Compliance", description: "Rigorous annual social auditing and state-sanctioned fiduciary reporting." },
+    { value: "100%",      label: "Non-Profit Mandate",   description: "Zero administrative dilution of designated grassroots relief funds." }
   ],
-  image: {
-    url: "https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&q=85&auto=format&fit=crop",
-    alt: "Healthcare camp in rural Bengal",
-    caption: "Rural Healthcare and Community Outreach Camp in the delta regions of West Bengal.",
-    badge: "Sundarbans Sector · Field Clinic",
-    seriesLabel: "Field Documentation Series · Vol. VIII",
-    auditYear: "2024 Audit",
-  },
+ image: {
+  url: "/about2.jpeg",
+  alt: "SMECON 2026 International Conference on Smart Manufacturing, Sustainable Energy and Computational Intelligence",
+  caption: "Bringing together researchers, academicians and innovators to exchange ideas, share discoveries and shape the future of technology. A celebration of knowledge, collaboration and scientific advancement at SMECON 2026.",
+  badge: "Sovarani Memorial College · Howrah",
+  seriesLabel: "SMECON International Conference · Research & Innovation",
+  auditYear: "2026 Edition",
+},
 };
 
 // ── Areas of work (homepage grid) ────────────────────────────────────────────
@@ -183,10 +182,10 @@ export const approachStages = [
 
 // ── Impact counters ───────────────────────────────────────────────────────────
 export const impactStats = [
-  { value: 12000, suffix: "+", label: "Lives Positively Impacted",    description: "Across health, literacy, and self-help programs in remote districts."           },
-  { value: 42,    suffix: "+", label: "Villages & Panchayats Reached", description: "Covering delta islands, Purulia uplands, and fringe agrarian settlements."        },
-  { value: 280,   suffix: "+", label: "Field Staff & Volunteers",      description: "Grassroots coordinators and tutors permanently based in rural clusters."           },
-  { value: 24,    suffix: "+", label: "Years of Ethical Benefaction",  description: "Dedicated governance and social welfare stewardship since inception."             },
+  { value: 1200, suffix: "+", label: "Lives Positively Impacted",    description: "Across health, literacy, and self-help programs in remote districts."           },
+  { value: 10,    suffix: "+", label: "Villages & Panchayats Reached", description: "Covering delta islands, Purulia uplands, and fringe agrarian settlements."        },
+  { value: 20,   suffix: "+", label: "Field Staff & Volunteers",      description: "Grassroots coordinators and tutors permanently based in rural clusters."           },
+  { value: 1,    suffix: "Y", label: "Years of Ethical Benefaction",  description: "Dedicated governance and social welfare stewardship since inception."             },
 ];
 
 // ── Partnerships section ──────────────────────────────────────────────────────
