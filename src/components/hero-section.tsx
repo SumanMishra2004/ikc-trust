@@ -84,8 +84,10 @@ export default function HeroSection() {
           className="block md:hidden object-cover object-center"
           quality={95}
         />
-        {/* Left-to-right subtle overlay */}
-        
+        {/* Mobile: bottom-to-top gradient overlay so text stays readable */}
+        <div className="block md:hidden absolute inset-x-0 bottom-0 h-1/4 z-10"
+          style={{ background: "linear-gradient(to top, rgba(255,255,240,0.92) 0%, rgba(255,255,240,0.6) 40%, transparent 100%)" }}
+        />
       </div>
 
       {/* ── Content area — left column ───────────────────────────────────── */}
@@ -94,7 +96,7 @@ export default function HeroSection() {
         the background image, so we only need to lay out the left content.
         The left column stops at ~55% width on large screens.
       */}
-      <div className="relative z-10 flex flex-col justify-center min-h-screen pt-24 pb-10">
+      <div className="relative z-20 flex flex-col justify-center min-h-screen pt-24 pb-10">
         <div className="w-full px-6 md:px-12 lg:px-20">
           <div className="max-w-[600px] lg:max-w-[52%] xl:max-w-[48%]">
 
